@@ -1,0 +1,6 @@
+{
+  "name": "شداد",
+  "description": "تطبيق أذان وإقامة خفيف وأنيق بتوقيت مدينة بورسعيد مع شريط علوي مباشر وعداد تنازلي وتصاعدي للإقامة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

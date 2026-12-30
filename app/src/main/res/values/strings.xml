@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">شداد</string>
+    <string name="city_port_said">بورسعيد</string>
+    <string name="city_port_said_full">مدينة بورسعيد، مصر</string>
+    <string name="method_egypt">الهيئة المصرية العامة للمساحة</string>
+
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_qibla">القبلة</string>
+    <string name="nav_sounds">الأصوات</string>
+    <string name="nav_settings">الإعدادات</string>
+
+    <string name="phase_next_adhan">الأذان القادم</string>
+    <string name="phase_adhan_now">حان الآن وقت الأذان</string>
+    <string name="phase_iqamah_wait">الوقت للإقامة</string>
+
+    <string name="mode_countdown">تنازلي</string>
+    <string name="mode_count_up">تصاعدي</string>
+
+    <string name="alert_full_audio">صوت كامل</string>
+    <string name="alert_vibration">اهتزاز فقط</string>
+    <string name="alert_notification">إشعار فقط</string>
+    <string name="alert_silent">صامت</string>
+
+    <string name="channel_live_bar_name">الشريط العلوي المباشر</string>
+    <string name="channel_live_bar_desc">يعرض موعد الأذان القادم وعدّاد الإقامة أعلى الشاشة</string>
+    <string name="channel_adhan_name">تنبيهات الأذان</string>
+    <string name="channel_adhan_desc">تنبيه وصوت دخول وقت الصلاة بتوقيت بورسعيد</string>
+    <string name="channel_iqamah_name">تنبيهات الإقامة</string>
+    <string name="channel_iqamah_desc">تنبيه وصوت الإقامة بعد انتهاء الأذان</string>
+
+    <string name="action_toggle_mode">تبديل العداد</string>
+    <string name="action_stop_audio">إيقاف الصوت</string>
+    <string name="action_end_adhan">انتهى الآذان</string>
+    <string name="widget_description">نافذة مصغّرة لعرض الأذان القادم وعدّاد الإقامة بتوقيت بورسعيد</string>
+
+    <string name="cd_toggle_counter_mode">تبديل نمط عداد الإقامة بين التنازلي والتصاعدي</string>
+    <string name="cd_hero_dawn">منظر هادئ لمئذنة ساحلية في بورسعيد عند الفجر</string>
+    <string name="cd_play_preview">تشغيل المعاينة الصوتية</string>
+    <string name="cd_stop_preview">إيقاف المعاينة الصوتية</string>
+    <string name="cd_download_audio">حفظ الصوت للعمل دون إنترنت</string>
+    <string name="cd_audio_cached">الصوت محفوظ على الجهاز</string>
+    <string name="cd_increase">زيادة</string>
+    <string name="cd_decrease">إنقاص</string>
+    <string name="cd_top_bar_toggle">تشغيل أو إيقاف الشريط العلوي المباشر</string>
+</resources>

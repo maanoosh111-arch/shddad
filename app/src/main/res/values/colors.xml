@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="shaddad_notif_title">#1B2422</color>
+    <color name="shaddad_notif_accent">#0F5C52</color>
+    <color name="shaddad_notif_muted">#5F6E6A</color>
+    <color name="shaddad_pill_bg">#0F5C52</color>
+    <color name="shaddad_pill_text">#FFFFFF</color>
+    <color name="shaddad_primary">#0F5C52</color>
+    <color name="shaddad_gold">#B8924A</color>
+</resources>
